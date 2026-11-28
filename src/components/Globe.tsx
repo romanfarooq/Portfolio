@@ -1,6 +1,7 @@
 "use client";
 
 import createGlobe from "cobe";
+import { useTranslations } from "next-intl";
 import { useRef, useEffect } from "react";
 import { useSpring, useMotionValue } from "motion/react";
 import type { COBEOptions } from "cobe";
@@ -48,6 +49,7 @@ interface GlobeProps {
 }
 
 export function Globe({ className, config = GLOBE_CONFIG }: GlobeProps) {
+  const t = useTranslations("about");
   const containerRef = useRef<HTMLDivElement>(null);
   const dragRef = useRef<{
     startX: number;
@@ -171,7 +173,7 @@ export function Globe({ className, config = GLOBE_CONFIG }: GlobeProps) {
         style={LAHORE_LABEL_STYLE}
         className="pointer-events-none rounded-full border border-white/20 bg-black/60 px-3 py-1 text-xs font-medium text-white shadow-lg shadow-black/20 backdrop-blur"
       >
-        Lahore
+        {t("city")}
       </div>
     </div>
   );
