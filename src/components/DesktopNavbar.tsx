@@ -1,3 +1,4 @@
+import { type MouseEvent } from "react";
 import { useTranslations } from "next-intl";
 
 import { Link } from "@/i18n/navigation";
@@ -6,7 +7,11 @@ import { LanguageSwitcher } from "@/components/LanguageSwitcher";
 export function DesktopNavbar() {
   const t = useTranslations("navbar");
 
-  const handleNavClick = (section: string) => {
+  const handleNavClick = (
+    event: MouseEvent<HTMLAnchorElement>,
+    section: string
+  ) => {
+    event.preventDefault();
     const element = document.getElementById(section);
     if (element) element.scrollIntoView({ behavior: "smooth" });
   };
@@ -25,7 +30,8 @@ export function DesktopNavbar() {
             (section) => (
               <li key={section} className="py-2">
                 <a
-                  onClick={() => handleNavClick(section)}
+                  href={`#${section}`}
+                  onClick={(event) => handleNavClick(event, section)}
                   className="cursor-pointer text-base text-neutral-300 capitalize transition-colors hover:text-white"
                 >
                   {t(section)}

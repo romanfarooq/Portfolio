@@ -1,5 +1,5 @@
-import { useState } from "react";
 import { useTranslations } from "next-intl";
+import { useState, type MouseEvent } from "react";
 import { motion, AnimatePresence } from "motion/react";
 
 import { Link } from "@/i18n/navigation";
@@ -11,7 +11,11 @@ export function MobileNavbar() {
 
   const [isNavOpen, setIsNavOpen] = useState(false);
 
-  const handleNavClick = (section: string) => {
+  const handleNavClick = (
+    event: MouseEvent<HTMLAnchorElement>,
+    section: string
+  ) => {
+    event.preventDefault();
     setIsNavOpen(false);
     setTimeout(() => {
       const element = document.getElementById(section);
@@ -55,7 +59,8 @@ export function MobileNavbar() {
                 (section) => (
                   <li key={section} className="py-2">
                     <a
-                      onClick={() => handleNavClick(section)}
+                      href={`#${section}`}
+                      onClick={(event) => handleNavClick(event, section)}
                       className="cursor-pointer text-lg text-neutral-300 capitalize transition-colors hover:text-white"
                     >
                       {t(section)}

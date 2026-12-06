@@ -45,7 +45,7 @@ export function Education() {
                   <ExternalLink className="group-hover:text-lavender size-4 shrink-0 text-neutral-500 transition-colors" />
                 </a>
               </h3>
-              <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+              <p className="mt-1 text-xs leading-relaxed text-neutral-400">
                 {t(education.location)}
               </p>
             </div>

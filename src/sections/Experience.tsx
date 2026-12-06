@@ -65,7 +65,7 @@ export function Experience() {
                 </span>
                 {t(experience.workplace)}
               </p>
-              <p className="mt-1 text-xs leading-relaxed text-neutral-500">
+              <p className="mt-1 text-xs leading-relaxed text-neutral-400">
                 {t("location")}
               </p>
             </div>

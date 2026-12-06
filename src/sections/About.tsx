@@ -28,7 +28,7 @@ export async function About() {
             width={1280}
             height={720}
             priority={true}
-            className="pointer-events-none absolute inset-0 size-full [mask-image:linear-gradient(to_bottom,black_45%,transparent_95%)] object-cover"
+            className="pointer-events-none absolute inset-0 size-full mask-[linear-gradient(to_bottom,black_45%,transparent_95%)] object-cover"
           />
           <div
             aria-hidden="true"
@@ -100,7 +100,7 @@ export async function About() {
         <aside className="relative row-span-1 h-full overflow-hidden rounded-2xl border border-amber-200/25 bg-[radial-gradient(ellipse_at_top_left,#694424_0%,#3a291f_45%,#211c21_100%)] p-6 transition-[border-color,box-shadow] duration-300 hover:border-amber-200/40 hover:shadow-lg hover:shadow-violet-950/15 md:col-span-2">
           <div
             aria-hidden="true"
-            className="pointer-events-none absolute -end-16 -top-16 size-48 rounded-full border border-amber-200/15 shadow-[0_0_0_28px_#fde68a08,0_0_0_56px_#fde68a05]"
+            className="pointer-events-none absolute -inset-e-16 -top-16 size-48 rounded-full border border-amber-200/15 shadow-[0_0_0_28px_#fde68a08,0_0_0_56px_#fde68a05]"
           />
           <div className="relative flex size-full flex-col items-center justify-center gap-4">
             <h3 className="mt-2 mb-2 text-center text-base md:text-xl">
