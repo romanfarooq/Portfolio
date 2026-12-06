@@ -27,7 +27,7 @@ export async function About() {
             alt={t("codingImageAlt")}
             width={1280}
             height={720}
-            priority={true}
+            sizes="(min-width: 1280px) 568px, (min-width: 768px) 45vw, 100vw"
             className="pointer-events-none absolute inset-0 size-full mask-[linear-gradient(to_bottom,black_45%,transparent_95%)] object-cover"
           />
           <div

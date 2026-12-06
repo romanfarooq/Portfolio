@@ -27,8 +27,6 @@ export function Experience() {
               width={56}
               height={56}
               sizes="56px"
-              unoptimized
-              loading="eager"
               className="size-14 shrink-0 rounded-xl bg-white object-contain p-1.5 ring-1 ring-white/10"
             />
             <div className="min-w-0 flex-1">

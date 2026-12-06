@@ -1,3 +1,4 @@
+import Image from "next/image";
 import { useRef } from "react";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 
@@ -21,36 +22,79 @@ export function ParallaxBackground() {
 
   return (
     <div
+      aria-hidden="true"
       ref={backgroundRef}
       className="absolute inset-x-0 top-0 h-screen overflow-hidden bg-black/40"
     >
       <figure className="relative h-screen overflow-hidden will-change-transform">
         {/* Background Layer - Sky */}
-        <div className="absolute inset-0 -z-50 h-screen w-full bg-[url('/assets/images/sky.webp')] bg-cover bg-bottom" />
+        <div className="absolute inset-0 -z-50 h-screen w-full">
+          <Image
+            src="/assets/images/sky.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            preload
+            className="object-cover object-bottom"
+          />
+        </div>
 
         {/* Mountain Layer 3 */}
         <motion.div
-          className="absolute inset-0 -z-40 bg-[url('/assets/images/mountain-3.webp')] bg-cover bg-bottom"
+          className="absolute inset-0 -z-40"
           style={{ y: mountain3Y }}
-        />
+        >
+          <Image
+            src="/assets/images/mountain-3.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            loading="eager"
+            className="object-cover object-bottom"
+          />
+        </motion.div>
 
         {/* Planets */}
-        <motion.div
-          className="absolute inset-0 -z-30 bg-[url('/assets/images/planets.webp')] bg-cover bg-bottom"
-          style={{ x: planetsX }}
-        />
+        <motion.div className="absolute inset-0 -z-30" style={{ x: planetsX }}>
+          <Image
+            src="/assets/images/planets.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            loading="eager"
+            className="object-cover object-bottom"
+          />
+        </motion.div>
 
         {/* Mountain Layer 2 */}
         <motion.div
-          className="absolute inset-0 -z-20 bg-[url('/assets/images/mountain-2.webp')] bg-cover bg-bottom"
+          className="absolute inset-0 -z-20"
           style={{ y: mountain2Y }}
-        />
+        >
+          <Image
+            src="/assets/images/mountain-2.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            loading="eager"
+            className="object-cover object-bottom"
+          />
+        </motion.div>
 
         {/* Mountain Layer 1 */}
         <motion.div
-          className="absolute inset-0 -z-10 bg-[url('/assets/images/mountain-1.webp')] bg-cover bg-bottom"
+          className="absolute inset-0 -z-10"
           style={{ y: mountain1Y }}
-        />
+        >
+          <Image
+            src="/assets/images/mountain-1.webp"
+            alt=""
+            fill
+            sizes="100vw"
+            loading="eager"
+            className="object-cover object-bottom"
+          />
+        </motion.div>
       </figure>
     </div>
   );
