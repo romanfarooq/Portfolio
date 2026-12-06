@@ -1,5 +1,6 @@
 import * as Logos from "@/components/logos";
 import * as Socials from "@/components/socials";
+import vixelsLogo from "../../public/assets/images/vixels.webp";
 
 export interface Tag {
   name: string;
@@ -60,7 +61,7 @@ export const experiences = [
   },
   {
     id: "vixels",
-    logo: "/assets/images/vixels.webp",
+    logo: vixelsLogo,
     company: "vixels.company",
     href: "https://vixels.dev/",
     employment: "fullTime",

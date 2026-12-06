@@ -23,10 +23,10 @@ export async function About() {
       <div className="mt-12 grid grid-cols-1 gap-4 md:auto-rows-fr md:grid-cols-6">
         <header className="relative row-span-2 flex min-h-120 items-end overflow-hidden rounded-2xl border border-violet-300/25 bg-[radial-gradient(ellipse_at_top_left,#674095_0%,#382052_45%,#1c122e_100%)] p-6 transition-[border-color,box-shadow] duration-300 hover:border-violet-300/25 hover:shadow-lg hover:shadow-violet-950/15 md:col-span-3 md:h-full md:min-h-60">
           <Image
-            src="/assets/images/embedded-workspace.webp"
+            src="/assets/images/workbench.webp"
             alt={t("codingImageAlt")}
             width={1280}
-            height={2276}
+            height={1920}
             sizes="(min-width: 1280px) 568px, (min-width: 768px) 45vw, 100vw"
             className="pointer-events-none absolute inset-0 size-full mask-[linear-gradient(to_bottom,black_55%,transparent_95%)] object-cover object-bottom"
           />

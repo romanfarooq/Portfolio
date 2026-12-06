@@ -27,7 +27,7 @@ export function Experience() {
               width={56}
               height={56}
               sizes="56px"
-              className="size-14 shrink-0 rounded-xl bg-white object-contain p-1.5 ring-1 ring-white/10"
+              className="size-14 shrink-0 rounded-xl object-contain"
             />
             <div className="min-w-0 flex-1">
               <div className="flex flex-wrap items-center gap-x-4 gap-y-2">
