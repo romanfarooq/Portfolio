@@ -17,11 +17,11 @@ export function HeroText() {
 
   return (
     <div
+      dir={isRtl ? "rtl" : "ltr"}
       className={cn(
         "z-10 flex h-[90vh] w-full flex-col justify-center gap-5 bg-clip-text px-5 pt-20 text-center sm:px-10 md:px-5 lg:px-15",
         isRtl ? "md:items-end md:text-right" : "md:items-start md:text-left"
       )}
-      dir={isRtl ? "rtl" : "ltr"}
     >
       <motion.h1
         className="w-full text-3xl font-medium text-white sm:text-4xl md:text-3xl"

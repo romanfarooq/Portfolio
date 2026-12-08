@@ -54,7 +54,14 @@
       "Datově řízená",
       "Škálovatelná",
       "Inovativní"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Obloha na pozadí",
+      "distantMountainsAlt": "Vzdálené horské vrcholy",
+      "planetsAlt": "Planety nad horami",
+      "middleMountainsAlt": "Horské hřebeny ve střední vzdálenosti",
+      "foregroundMountainsAlt": "Horský hřeben v popředí"
+    }
   },
   "about": {
     "title": "O mně",

@@ -54,7 +54,14 @@
       "ڈیٹا پر مبنی",
       "قابل توسیع",
       "جدید"
-    ]
+    ],
+    "background": {
+      "skyAlt": "پس منظر میں آسمان",
+      "distantMountainsAlt": "دور پہاڑوں کی چوٹیاں",
+      "planetsAlt": "پہاڑوں کے اوپر سیارے",
+      "middleMountainsAlt": "درمیانی فاصلے پر پہاڑی سلسلے",
+      "foregroundMountainsAlt": "سامنے کی پہاڑی چوٹی"
+    }
   },
   "about": {
     "title": "میرے بارے میں",

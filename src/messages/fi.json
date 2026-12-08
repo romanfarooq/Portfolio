@@ -54,7 +54,14 @@
       "Datavetoisia",
       "Skaalautuvia",
       "Innovatiivisia"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Taustalla näkyvä taivas",
+      "distantMountainsAlt": "Kaukaiset vuorenhuiput",
+      "planetsAlt": "Planeettoja vuorten yllä",
+      "middleMountainsAlt": "Vuorenharjanteita keskietäisyydellä",
+      "foregroundMountainsAlt": "Vuorenharjanne etualalla"
+    }
   },
   "about": {
     "title": "Tietoa minusta",

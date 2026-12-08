@@ -54,7 +54,14 @@
       "Pilotées par les données",
       "Évolutives",
       "Innovantes"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Ciel en arrière-plan",
+      "distantMountainsAlt": "Sommets lointains",
+      "planetsAlt": "Planètes au-dessus des montagnes",
+      "middleMountainsAlt": "Crêtes montagneuses au second plan",
+      "foregroundMountainsAlt": "Crête montagneuse au premier plan"
+    }
   },
   "about": {
     "title": "À propos de moi",

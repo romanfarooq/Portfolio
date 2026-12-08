@@ -54,7 +54,14 @@
       "데이터 기반",
       "확장 가능한",
       "혁신적인"
-    ]
+    ],
+    "background": {
+      "skyAlt": "배경 하늘",
+      "distantMountainsAlt": "멀리 보이는 산봉우리",
+      "planetsAlt": "산 위의 행성들",
+      "middleMountainsAlt": "중간 거리의 산등성이",
+      "foregroundMountainsAlt": "전경의 산등성이"
+    }
   },
   "about": {
     "title": "소개",

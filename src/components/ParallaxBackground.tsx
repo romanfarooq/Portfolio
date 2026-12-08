@@ -1,8 +1,10 @@
 import Image from "next/image";
 import { useRef } from "react";
+import { useTranslations } from "next-intl";
 import { motion, useScroll, useSpring, useTransform } from "motion/react";
 
 export function ParallaxBackground() {
+  const t = useTranslations("hero.background");
   const backgroundRef = useRef<HTMLDivElement>(null);
 
   const { scrollYProgress } = useScroll({
@@ -31,7 +33,7 @@ export function ParallaxBackground() {
         <div className="absolute inset-0 -z-50 h-screen w-full">
           <Image
             src="/assets/images/sky.webp"
-            alt=""
+            alt={t("skyAlt")}
             fill
             sizes="100vw"
             preload
@@ -46,7 +48,7 @@ export function ParallaxBackground() {
         >
           <Image
             src="/assets/images/mountain-3.webp"
-            alt=""
+            alt={t("distantMountainsAlt")}
             fill
             sizes="100vw"
             loading="eager"
@@ -58,7 +60,7 @@ export function ParallaxBackground() {
         <motion.div className="absolute inset-0 -z-30" style={{ x: planetsX }}>
           <Image
             src="/assets/images/planets.webp"
-            alt=""
+            alt={t("planetsAlt")}
             fill
             sizes="100vw"
             loading="eager"
@@ -73,7 +75,7 @@ export function ParallaxBackground() {
         >
           <Image
             src="/assets/images/mountain-2.webp"
-            alt=""
+            alt={t("middleMountainsAlt")}
             fill
             sizes="100vw"
             loading="eager"
@@ -88,7 +90,7 @@ export function ParallaxBackground() {
         >
           <Image
             src="/assets/images/mountain-1.webp"
-            alt=""
+            alt={t("foregroundMountainsAlt")}
             fill
             sizes="100vw"
             loading="eager"

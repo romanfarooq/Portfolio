@@ -54,7 +54,14 @@
       "Basate sui dati",
       "Scalabili",
       "Innovative"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Cielo sullo sfondo",
+      "distantMountainsAlt": "Vette montuose lontane",
+      "planetsAlt": "Pianeti sopra le montagne",
+      "middleMountainsAlt": "Crinali montuosi a media distanza",
+      "foregroundMountainsAlt": "Crinale montuoso in primo piano"
+    }
   },
   "about": {
     "title": "Chi sono",

@@ -54,7 +54,14 @@
       "Datagedreven",
       "Schaalbaar",
       "Innovatief"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Hemel op de achtergrond",
+      "distantMountainsAlt": "Bergtoppen in de verte",
+      "planetsAlt": "Planeten boven de bergen",
+      "middleMountainsAlt": "Bergruggen op middellange afstand",
+      "foregroundMountainsAlt": "Bergrug op de voorgrond"
+    }
   },
   "about": {
     "title": "Over mij",

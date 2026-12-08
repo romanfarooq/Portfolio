@@ -54,7 +54,14 @@
       "Datengetrieben",
       "Skalierbar",
       "Innovativ"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Himmel im Hintergrund",
+      "distantMountainsAlt": "Ferne Berggipfel",
+      "planetsAlt": "Planeten über den Bergen",
+      "middleMountainsAlt": "Bergkämme in mittlerer Entfernung",
+      "foregroundMountainsAlt": "Bergkamm im Vordergrund"
+    }
   },
   "about": {
     "title": "Über mich",

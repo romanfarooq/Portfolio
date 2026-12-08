@@ -12,6 +12,8 @@ export function Frameworks() {
         {firstCircle.map((skill) => (
           <span
             key={skill.name}
+            role="img"
+            aria-label={skill.name}
             className="rounded-sm duration-200 hover:scale-110"
           >
             <skill.icon width={40} height={40} />
@@ -22,6 +24,8 @@ export function Frameworks() {
         {secondCircle.map((skill) => (
           <span
             key={skill.name}
+            role="img"
+            aria-label={skill.name}
             className="rounded-sm duration-200 hover:scale-110"
           >
             <skill.icon width={25} height={25} />

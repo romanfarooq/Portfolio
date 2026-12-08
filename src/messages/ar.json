@@ -54,7 +54,14 @@
       "معتمدة على البيانات",
       "قابلة للتوسع",
       "مبتكرة"
-    ]
+    ],
+    "background": {
+      "skyAlt": "السماء في الخلفية",
+      "distantMountainsAlt": "قمم جبال بعيدة",
+      "planetsAlt": "كواكب فوق الجبال",
+      "middleMountainsAlt": "سلاسل جبلية على مسافة متوسطة",
+      "foregroundMountainsAlt": "حافة جبلية في المقدمة"
+    }
   },
   "about": {
     "title": "نبذة عني",

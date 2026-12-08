@@ -54,7 +54,14 @@
       "数据驱动",
       "可扩展",
       "创新"
-    ]
+    ],
+    "background": {
+      "skyAlt": "背景天空",
+      "distantMountainsAlt": "远处的山峰",
+      "planetsAlt": "群山上方的行星",
+      "middleMountainsAlt": "中景山脊",
+      "foregroundMountainsAlt": "前景山脊"
+    }
   },
   "about": {
     "title": "关于我",

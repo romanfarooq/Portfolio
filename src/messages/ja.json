@@ -54,7 +54,14 @@
       "データ駆動",
       "スケーラブル",
       "革新的"
-    ]
+    ],
+    "background": {
+      "skyAlt": "背景の空",
+      "distantMountainsAlt": "遠くの山頂",
+      "planetsAlt": "山々の上に浮かぶ惑星",
+      "middleMountainsAlt": "中景の山並み",
+      "foregroundMountainsAlt": "手前の山の稜線"
+    }
   },
   "about": {
     "title": "自己紹介",

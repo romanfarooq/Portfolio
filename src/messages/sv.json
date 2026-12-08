@@ -54,7 +54,14 @@
       "Datadrivna",
       "Skalbara",
       "Innovativa"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Himmel i bakgrunden",
+      "distantMountainsAlt": "Avlägsna bergstoppar",
+      "planetsAlt": "Planeter ovanför bergen",
+      "middleMountainsAlt": "Bergsryggar på medellångt avstånd",
+      "foregroundMountainsAlt": "Bergsrygg i förgrunden"
+    }
   },
   "about": {
     "title": "Om mig",

@@ -54,7 +54,14 @@
       "Basadas en datos",
       "Escalables",
       "Innovadoras"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Cielo de fondo",
+      "distantMountainsAlt": "Picos de montañas lejanos",
+      "planetsAlt": "Planetas sobre las montañas",
+      "middleMountainsAlt": "Crestas montañosas a media distancia",
+      "foregroundMountainsAlt": "Cresta montañosa en primer plano"
+    }
   },
   "about": {
     "title": "Sobre mí",

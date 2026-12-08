@@ -54,7 +54,14 @@
       "Data-Driven",
       "Scalable",
       "Innovative"
-    ]
+    ],
+    "background": {
+      "skyAlt": "Sky backdrop",
+      "distantMountainsAlt": "Distant mountain peaks",
+      "planetsAlt": "Planets above the mountains",
+      "middleMountainsAlt": "Mountain ridges in the middle distance",
+      "foregroundMountainsAlt": "Foreground mountain ridge"
+    }
   },
   "about": {
     "title": "About Me",
