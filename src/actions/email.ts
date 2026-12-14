@@ -28,7 +28,7 @@ export async function sendEmail(locale: Locale, formData: FormData) {
 
     const response = await resend.emails.send({
       from: "Contact Form <onboarding@resend.dev>",
-      to: "theromanfarooq@gmail.com",
+      to: "roman.farooq.mail@gmail.com",
       subject: `New Portfolio Contact from ${validatedData.name}`,
       react: ContactEmail({
         name: validatedData.name,

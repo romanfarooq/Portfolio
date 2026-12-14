@@ -43,7 +43,7 @@ export async function generateMetadata(): Promise<Metadata> {
     openGraph: {
       type: "website",
       countryName: "Pakistan",
-      emails: ["theromanfarooq@gmail.com"],
+      emails: ["roman.farooq.mail@gmail.com"],
       locale: locale,
       url: localePathnames[locale],
       title: t("openGraphTitle"),
@@ -78,7 +78,7 @@ export async function generateMetadata(): Promise<Metadata> {
     },
     verification: {
       yandex: "854875a833bcda72",
-      me: "mailto:theromanfarooq@gmail.com"
+      me: "mailto:roman.farooq.mail@gmail.com"
     },
     robots: {
       index: true,

@@ -6,7 +6,7 @@ import { motion, AnimatePresence } from "motion/react";
 
 import { Copy, CopyDone } from "@/components/icons";
 
-const CONTACT_EMAIL = "theromanfarooq@gmail.com";
+const CONTACT_EMAIL = "roman.farooq.mail@gmail.com";
 
 export function CopyEmailButton() {
   const t = useTranslations("copyEmail");
