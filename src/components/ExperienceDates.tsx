@@ -10,12 +10,13 @@ export function ExperienceDates({
   const format = useFormatter();
   const t = useTranslations("experience");
 
-  const month = (value: string) =>
-    format.dateTime(new Date(`${value}-01T12:00:00Z`), {
+  const month = (value: string) => {
+    return format.dateTime(new Date(`${value}-01T12:00:00Z`), {
       month: "short",
       year: "numeric",
       timeZone: "UTC"
     });
+  };
 
   return (
     <p className="shrink-0 text-xs leading-6 text-neutral-400 sm:text-[13px]">
